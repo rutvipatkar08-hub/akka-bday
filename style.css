@@ -1,0 +1,450 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #fff4f7;
+    font-family: Georgia, serif;
+    color: #a65d7b;
+}
+
+/* Birthday welcome screen */
+
+.welcome-screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.birthday-card {
+    background: #fffdfd;
+    padding: 45px 30px;
+    border-radius: 25px;
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 10px 35px #e8cbd5;
+    border: 2px solid #f5dce5;
+}
+
+.small-text {
+    color: #b8879c;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: 45px;
+    color: #a65d7b;
+    margin-bottom: 25px;
+}
+
+.message {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+#runaway {
+    background-color: #d98bad;
+    color: white;
+}
+
+#runaway:hover {
+    background: #eacbd8;
+}
+
+.fav-btn {
+    background: #d98eaa;
+    color: white;
+}
+
+.fav-btn:hover {
+    background: #bd6f91;
+}
+
+
+/* Chapter 20 */
+
+#surprise {
+    display: none;
+    min-height: 100vh;
+    background: #fff4f7;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.chapter-menu {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.chapter-menu h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.surprise-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.surprise-card {
+    background: #fffdfd;
+    border: 2px solid #f5dce5;
+    border-radius: 22px;
+    padding: 30px 20px;
+    color: #a65d7b;
+    box-shadow: 0 8px 20px #ead4dd;
+    transition: 0.3s;
+        width: 100%;
+    max-width: 600px;
+}
+
+.surprise-card:hover {
+    transform: translateY(-7px);
+    background: #fff0f5;
+}
+
+.card-icon {
+    display: block;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.surprise-card h2 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.surprise-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* Individual surprise sections */
+
+.surprise-content {
+    display: none;
+    width: 100%;
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.surprise-content h1 {
+    margin-bottom: 25px;
+}
+
+.surprise-content p {
+    line-height: 1.8;
+}
+
+.back-btn {
+    margin-top: 40px;
+    background: #d98eaa;
+    color: white;
+}
+
+.back-btn:hover {
+    background: #bd6f91;
+}
+
+
+/* Memories scrapbook */
+
+#memories {
+    max-width: 1100px;
+}
+
+.memory-intro {
+    max-width: 550px;
+    margin: 0 auto 35px;
+    font-size: 17px;
+}
+
+
+/* Asymmetric collage */
+
+.memory-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: 110px;
+    grid-auto-flow: dense;
+    gap: 18px;
+    width: 100%;
+    margin: 40px auto;
+    padding: 15px;
+}
+
+.memory-card {
+    background: #fffdfd;
+    padding: 10px 10px 16px;
+    border-radius: 5px;
+    box-shadow: 0 6px 18px #ead4dd;
+    border: 1px solid #f5dce5;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.memory-card img {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    object-fit: cover;
+    display: block;
+}
+
+.memory-card p {
+    font-size: 13px;
+    margin-top: 8px;
+    text-align: center;
+    color: #a65d7b;
+}
+
+/* Placeholder when a photo has not been added yet */
+
+.memory-card.no-photo {
+    background: #fff0f5;
+}
+
+.memory-card.no-photo::before {
+    content: "♡";
+    display: grid;
+    place-items: center;
+    flex: 1;
+    font-size: 40px;
+    color: #d98eaa;
+}
+
+/* Different photo sizes and angles */
+
+.memory-card:nth-child(8n + 1) {
+    grid-column: span 2;
+    grid-row: span 3;
+    transform: rotate(-2deg);
+}
+
+.memory-card:nth-child(8n + 2) {
+    grid-column: span 1;
+    grid-row: span 2;
+    transform: rotate(2deg);
+}
+
+.memory-card:nth-child(8n + 3) {
+    grid-column: span 1;
+    grid-row: span 2;
+    transform: rotate(-1deg);
+}
+
+.memory-card:nth-child(8n + 4) {
+    grid-column: span 2;
+    grid-row: span 2;
+    transform: rotate(1deg);
+}
+
+.memory-card:nth-child(8n + 5) {
+    grid-column: span 1;
+    grid-row: span 3;
+    transform: rotate(2deg);
+}
+
+.memory-card:nth-child(8n + 6) {
+    grid-column: span 1;
+    grid-row: span 2;
+    transform: rotate(-2deg);
+}
+
+.memory-card:nth-child(8n + 7) {
+    grid-column: span 2;
+    grid-row: span 2;
+    transform: rotate(-1deg);
+}
+
+.memory-card:nth-child(8n) {
+    grid-column: span 2;
+    grid-row: span 3;
+    transform: rotate(2deg);
+}
+
+.memory-card:hover {
+    transform: rotate(0deg) scale(1.03);
+    z-index: 2;
+}
+
+
+/* 20 Little Reasons */
+
+.section-subtitle {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 17px;
+}
+
+.reasons-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.reason-card {
+    background: #fffaf5;
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.reason-card:hover {
+    transform: translateY(-5px);
+}
+
+.reason-card span {
+    font-size: 24px;
+    font-weight: bold;
+    color: #d17a8a;
+    min-width: 35px;
+}
+
+.reason-card p {
+    font-size: 16px;
+    color: #5a3e45;
+    line-height: 1.5;
+}
+
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+
+    .chapter-menu h1 {
+        font-size: 38px;
+    }
+
+    .surprise-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .surprise-card {
+        padding: 25px 15px;
+    }
+
+    .memory-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 95px;
+        gap: 12px;
+        padding: 10px;
+    }
+
+    .memory-card:nth-child(8n + 1),
+    .memory-card:nth-child(8n) {
+        grid-column: span 2;
+        grid-row: span 3;
+    }
+
+    .memory-card:nth-child(8n + 2),
+    .memory-card:nth-child(8n + 3),
+    .memory-card:nth-child(8n + 5),
+    .memory-card:nth-child(8n + 6) {
+        grid-column: span 1;
+        grid-row: span 2;
+    }
+
+    .memory-card:nth-child(8n + 4),
+    .memory-card:nth-child(8n + 7) {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+
+    .reasons-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .reason-card {
+        padding: 20px;
+    }
+
+    .birthday-card {
+        padding: 35px 20px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .message {
+        font-size: 16px;
+    }
+
+    .buttons {
+        gap: 15px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 13px 20px;
+    }
+}
+
+
+/* Birthday video */
+.video-container {
+    max-width: 750px;
+    width: 90%;
+    margin: 30px auto;
+    background: #fffdfd;
+    padding: 15px;
+    border-radius: 25px;
+    border: 2px solid #f5dce5;
+    box-shadow: 0 8px 25px #ead4dd;
+}
+
+.video-container video {
+    width: 100%;
+    display: block;
+    border-radius: 15px;
+}

@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chapter 20 ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Birthday welcome screen -->
+    <section class="welcome-screen" id="welcome">
+
+        <div class="birthday-card">
+
+            <p class="small-text">A little surprise for you</p>
+
+            <h1>Happy Birthday! 🎂</h1>
+
+            <p class="message">
+                Today is all about you.<br>
+                Ready for your little surprise?
+            </p>
+
+            <div class="buttons">
+
+                <button id="runaway">
+                    Thank you
+                </button>
+
+                <button class="fav-btn" onclick="showSurprise()">
+                    Thank you, my fav sis ♡
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Chapter 20 surprise section -->
+    <section id="surprise">
+
+        <!-- Chapter menu -->
+        <div class="chapter-menu">
+
+            <h1>Chapter 20 ♡</h1>
+
+            <p class="message">
+                What would you like to open first,
+                birthday girl?
+            </p>
+
+            <div class="surprise-grid">
+
+                <button class="surprise-card"
+                    onclick="openSection('memories')">
+
+                    <span class="card-icon">📸</span>
+
+                    <h2>Our Memories</h2>
+
+                    <p>A little collection of us</p>
+
+                </button>
+
+
+                <button class="surprise-card"
+                    onclick="openSection('video')">
+
+                    <span class="card-icon">🎥</span>
+
+                    <h2>A Video for You</h2>
+
+                    <p>Some messages from the heart</p>
+
+                </button>
+
+
+                <button class="surprise-card"
+                    onclick="openSection('letter')">
+
+                    <span class="card-icon">💌</span>
+
+                    <h2>A Letter for You</h2>
+
+                    <p>Something I want you to know</p>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Our Memories -->
+        <section class="surprise-content" id="memories">
+
+            <h1>Our Memories ♡</h1>
+
+            <div class="memory-gallery" id="memoryGallery">
+            </div>
+
+            <button class="back-btn" onclick="backToMenu()">
+                ← Back to Chapter 20
+            </button>
+
+        </section>
+
+
+        <!-- Video -->
+        
+<section class="surprise-content" id="video">
+    <h1>A Video for You ♡</h1>
+
+    <p class="section-subtitle">
+        A little memory, hope you like it.
+    </p>
+
+   <div class="video-container">
+    <video controls preload="auto" width="100%">
+        <source src="video/akkabday.mp4" type="video/mp4">
+    </video>
+</div>
+
+    <button class="back-btn" onclick="backToMenu()">
+        ← Back to Chapter 20
+    </button>
+</section>
+
+
+
+        <!-- Letter -->
+        <section class="surprise-content" id="letter">
+
+            <h1>A Letter for You 💌</h1>
+
+            <p>Happy Birthday Akka!!! 🥳🎉✨ I can’t believe you are 20 already. It seems like yesterday when we used to fight 
+                with each other for silly stuff, pull each others hair and get on the each others nerves. You’ll also graduate 
+                next year, time truly flies🥹. I hope you achieve everything that you set your mind to. I hope you make
+                amazing friends wherever you go😁. You’ve been the sweetest elder sister to me, who never says ‘no’ to anything. 
+                So I really hope you learn to say ‘no’😭. You are such a fun person to have around😘. I couldn’t imagine my life 
+                without you, without all the fun banters we’ve had since childhood🤪. I hope you’re always surrounded by happiness. 
+                And I wish you get everything that you deserve. I love you so much! ❤️</p>
+
+            <button class="back-btn" onclick="backToMenu()">
+                ← Back to Chapter 20
+            </button>
+
+        </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
